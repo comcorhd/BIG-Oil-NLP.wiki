@@ -75,7 +75,7 @@ Baixe o modelo pré-treinado no Bosque-UD 2.5 workbench e adicione à pasta `jPT
 
     $ cd jPTDP
     $ wget https://www.dropbox.com/s/fn0r48xhn67inpt/outputs.tar.gz
-    $ tar xvzf outputs.tar.gz
+    $ tar -xvzf outputs.tar.gz
 
 Execute o algoritmo no arquivo já anotado anteriormente pelo UDPipe (ver dependências em [README](https://github.com/comcorhd/BIG-Oil-NLP/tree/master/jPTDP)). Exemplo:
 
