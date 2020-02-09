@@ -40,9 +40,9 @@ Para baixar a ET, veja os comandos em:
 
     https://SeuUsername:SuaSenha@github.com/comcorhd/BIG-Oil-NLP.git
 
-3. Na variável `VALIDAR_UD`, mude o valor para a linha abaixo (é necessário ter baixo o repositório ACDC-UD):
+3. Na variável `VALIDAR_UD`, mude o valor para a linha abaixo (é necessário ter baixado o repositório ACDC-UD):
 
-    f"{os.path.abspath(os.path.dirname(\_\_file\_\_)).rsplit('/', 1)\[0]}/ACDC-UD/validar_UD.txt"
+    VALIDAR_UD = f"{os.path.abspath(os.path.dirname(\_\_file\_\_)).rsplit('/', 1)\[0]}/ACDC-UD/validar_UD.txt"
 
 **No arquivo `Interrogat-rio/www/cgi-bin/variables.py`**
 
