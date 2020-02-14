@@ -8,6 +8,12 @@ Como instalar o Ubuntu dentro do sistema Windows:
 
 - [Ativando o WSL](https://docs.microsoft.com/pt-br/windows/wsl/install-win10)
 
+Depois da instalação, atualize o Ubuntu com os seguintes comandos:
+
+    $ sudo apt update
+
+    $ sudo apt upgrade
+
 Para executar programas do Linux depois de instalado o Ubuntu no Windows, instale o Xming:
 
 - [Xming](https://sourceforge.net/projects/xming/)
