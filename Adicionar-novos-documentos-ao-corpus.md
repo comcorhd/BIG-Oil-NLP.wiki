@@ -35,3 +35,12 @@ Criar a pasta `documents` a partir dessas frases. Exemplo:
 Copiar os arquivos da pasta `documents` desse experimento para a pasta `documents` raíz, ou seja, para o golden do repositório. Exemplo:
 
     $ cp 5TEM/ju/documents/* documents
+
+### Para treinar um modelo no UDPipe
+
+    BIG-Oil-NLP$ python3 scripts/tirar_xpos.py arquivo.conllu > arquivo2.conllu
+    udpipe$ ./udpipe-1.2.0 --train --tokenizer --tagger --parser modelo.udpipe arquivos.conllu
+
+### Para treinar um modelo no jPTDP
+
+(preencher)
