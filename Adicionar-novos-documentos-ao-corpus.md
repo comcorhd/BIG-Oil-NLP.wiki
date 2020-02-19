@@ -4,7 +4,7 @@
 
 Anotar com o UDPipe e redirecionar o output para a pasta do experimento. Exemplo:
 
-    udpipe$ ./udpipe/udpipe-1.2.0 --tokenize --tag --parse modelo.udpipe ../5TEM/raw/* > ../5TEM/udpipe/5TEM.conllu
+    udpipe$ ./udpipe-1.2.0 --tokenize --tag --parse modelo.udpipe ../5TEM/raw/* > ../5TEM/udpipe/5TEM.conllu
 
 Ajeitar o `sent_id` das frases anotadas. Exemplo:
 
