@@ -21,7 +21,7 @@ Baixe o modelo pré-treinado no Bosque-UD 2.5 workbench e adicione à pasta `jPT
 
 Execute o algoritmo no arquivo já anotado anteriormente pelo UDPipe (ver dependências em [README](https://github.com/comcorhd/BIG-Oil-NLP/tree/master/jPTDP)). Exemplo:
 
-    $ cd src
+    BIG-Oil-NLP$ cd jPTDP/src
     $ python jPTDP.py --predict --model ../outputs/jPTDP_pt_ud.model --params ../outputs/jPTDP_pt_ud.params --test ../../5TEM/udpipe/5TEM_sent_id.conllu --outdir ../../5TEM/jptdp --output 5TEM.conllu
 
 
@@ -43,4 +43,6 @@ Copiar os arquivos da pasta `documents` desse experimento para a pasta `document
 
 ### Para treinar um modelo no jPTDP
 
-(preencher)
+    BIG-Oil-NLP$ cd jPTDP/src
+
+    $ python jPTDP.py --dynet-seed 123456789 --dynet-mem 2000 --epochs 5 --lstmdims 256 --lstmlayers 2 --hidden 512 --wembedding 600 --cembedding 150 --pembedding 100 --prevectors glove/glove_s600.txt --model modelo.model --params modelo.params --outdir . --train arquivo.conllu
