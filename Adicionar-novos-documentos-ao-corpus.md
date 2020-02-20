@@ -1,6 +1,4 @@
-## Adicionando novos arquivos ao repositório
-
-### Anotando-os com o UDPipe
+# Anotando documentos com o UDPipe
 
 Anotar com o UDPipe e redirecionar o output para a pasta do experimento. Exemplo:
 
@@ -11,7 +9,7 @@ Ajeitar o `sent_id` das frases anotadas. Exemplo:
     BIG-Oil-NLP$ python3 scripts/fix_sent_id.py 5TEM/udpipe/5TEM.conllu > 5TEM/udpipe/5TEM_sent_id.conllu
 
 
-### Anotando-os com o jPTDP
+# Anotando com o jPTDP
 
 Baixe o modelo pré-treinado no Bosque-UD 2.5 workbench e adicione à pasta `jPTDP`:
 
@@ -25,7 +23,7 @@ Execute o algoritmo no arquivo já anotado anteriormente pelo UDPipe (ver depend
     $ python jPTDP.py --predict --model ../outputs/jPTDP_pt_ud.model --params ../outputs/jPTDP_pt_ud.params --test ../../5TEM/udpipe/5TEM_sent_id.conllu --outdir ../../5TEM/jptdp --output 5TEM.conllu
 
 
-### Para adicionar arquivos anotados à pasta `documents`
+# Para adicionar arquivos anotados à pasta `documents`
 
 Criar a pasta `documents` a partir dessas frases. Exemplo:
 
@@ -36,12 +34,12 @@ Copiar os arquivos da pasta `documents` desse experimento para a pasta `document
 
     $ cp 5TEM/ju/documents/* documents
 
-### Para treinar um modelo no UDPipe
+# Para treinar um modelo no UDPipe
 
     BIG-Oil-NLP$ python3 scripts/tirar_xpos.py arquivo.conllu > arquivo2.conllu
     udpipe$ ./udpipe-1.2.0 --train --tokenizer --tagger --parser modelo.udpipe arquivos.conllu
 
-### Para treinar um modelo no jPTDP
+# Para treinar um modelo no jPTDP
 
     BIG-Oil-NLP$ cd jPTDP/src
 
