@@ -34,22 +34,3 @@ Para baixar a ET, veja os comandos em:
 1. https://github.com/alvelvis/Interrogat-rio
 
 2. https://github.com/alvelvis/Julgamento
-
-
-### Para integrar os componentes da ET com o repositório do BIG Oil, siga os passos a seguir:
-
-**No arquivo `Julgamento/config.py`**
-
-1. Mude o valor da variável `COMCORHD` para `True`
-
-2. Na variável `REPOSITORIES`, adicione a linha a seguir entre aspas, editando seu usuário e senha (ou removendo a parte de usuário e senha, caso não seja colaborador do repositório):
-
-    https://SeuUsername:SuaSenha@github.com/comcorhd/BIG-Oil-NLP.git
-
-3. Na variável `VALIDAR_UD`, mude o valor para a linha abaixo (é necessário ter baixado o repositório ACDC-UD):
-
-    VALIDAR_UD = f"{os.path.abspath(os.path.dirname(\_\_file\_\_)).rsplit('/', 1)\[0]}/ACDC-UD/validar_UD.txt"
-
-**No arquivo `Interrogat-rio/www/cgi-bin/variables.py`**
-
-1. Mude o valor da variável `validar_UD` para `../../ACDC-UD/validar_UD.txt`
